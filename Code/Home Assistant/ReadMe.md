@@ -1,4 +1,16 @@
 # IBEM ESPHome HA YAML
+
+<!-- ditronix-code-index -->
+## Example index
+
+Read the selected example’s configuration and any companion setup notes before validating or installing it. Check board pins, calibration, network settings and your own credentials before flashing.
+
+### Files in this folder
+
+- [ibem-battery-monitor.yaml](ibem-battery-monitor.yaml)
+- [ibem-test.yaml](ibem-test.yaml)
+<!-- /ditronix-code-index -->
+
 A simple integration script for use with the IBEM and HA / ESPHome
 
 IBEM Examples in Home Assistant using ESPHome

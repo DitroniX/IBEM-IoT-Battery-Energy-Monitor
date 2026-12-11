@@ -1,3 +1,22 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [Home Assistant](Home%20Assistant/) | Home Assistant or ESPHome examples and configuration. |
+| [IBEM ESP32C3 SDK 1.00 Firmware](IBEM%20ESP32C3%20SDK%201.00%20Firmware/) | PlatformIO project files and examples. |
+| [IBEM ESP32C3 SDK ADC Test](IBEM%20ESP32C3%20SDK%20ADC%20Test/) | PlatformIO project files and examples. |
+| [IBEM ESP32C3 SDK DC Voltage Test](IBEM%20ESP32C3%20SDK%20DC%20Voltage%20Test/) | PlatformIO project files and examples. |
+| [IBEM ESP32C3 SDK OLED Test](IBEM%20ESP32C3%20SDK%20OLED%20Test/) | PlatformIO project files and examples. |
+| [IBEM ESP32C3 SDK OneWire Temperature Sensor Test](IBEM%20ESP32C3%20SDK%20OneWire%20Temperature%20Sensor%20Test/) | PlatformIO project files and examples. |
+| [IBEM ESP32C3 SDK PWM DC Meter Test](IBEM%20ESP32C3%20SDK%20PWM%20DC%20Meter%20Test/) | PlatformIO project files and examples. |
+| [IBEM ESP32C3 SDK RGB LED Test](IBEM%20ESP32C3%20SDK%20RGB%20LED%20Test/) | PlatformIO project files and examples. |
+| [IBEM ESP32C3 SDK USER Button Interrupt Test](IBEM%20ESP32C3%20SDK%20USER%20Button%20Interrupt%20Test/) | PlatformIO project files and examples. |
+| [IBEM ESP32C3 SDK USER Button Test](IBEM%20ESP32C3%20SDK%20USER%20Button%20Test/) | PlatformIO project files and examples. |
+<!-- /ditronix-code-index -->
+
 **IBEM ESP32C3 IoT Battery Energy Monitor SDK**
 
 ------------
@@ -58,4 +77,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
