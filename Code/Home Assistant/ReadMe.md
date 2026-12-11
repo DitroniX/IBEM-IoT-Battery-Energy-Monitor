@@ -30,6 +30,17 @@ https://quinled.info/esphome-font-upload/
 
 NB.In IBEM, the font(s) are stored in /homeassistant/esphome/fonts
 
+[Project README](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor#readme)
+
+## Further information
+
+| Project resources | Community and support |
+| --- | --- |
+| [Code examples](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/tree/main/Code) for firmware and sketches | [Discussions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/discussions) for questions and feedback |
+| [Datasheets and information](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/tree/main/Datasheets%20and%20Information) for hardware documentation | [Issues](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/issues) for bug reports and fixes |
+| [Certification](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/tree/main/Certification) for project and component records | [Contact DitroniX](https://ditronix.net/pages/contact) |
+| [Code documentation](https://ditronix.github.io/code/IBEM-IoT-Battery-Energy-Monitor/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
 **Dave Williams · Maidstone, UK**
