@@ -1,5 +1,7 @@
 ## IBEM ESP32C3 IoT Battery Energy Monitor SDK Board
 
+[IBEM logo (PNG)](Datasheets%20and%20Information/IBEM%20Logo.png)
+
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
 [![DitroniX WiKi Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki)
