@@ -1,5 +1,7 @@
 # IBEM ESPHome HA YAML
 
+**ESPHome setup** · Choose the YAML for your board and example. The YAML sets the board to `esp32-c3-devkitm-1`. Fill in any required `!secret` values in your local `secrets.yaml`. Validate the YAML in ESPHome Device Builder before installing it.
+
 <!-- ditronix-code-index -->
 ## Example index
 
