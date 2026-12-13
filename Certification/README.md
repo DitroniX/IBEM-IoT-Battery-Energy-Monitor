@@ -41,7 +41,13 @@ These reports cover the named radio modules and the tests identified in each rep
 - [ESP32-C3-MINI-1 ANATEL Certification](ESP32-C3-MINI-1%20ANATEL%20Certification.pdf)
 - [ESP32-C3-MINI-1 Wi-Fi Certification](ESP32-C3-MINI-1%20Wi-Fi%20Certification.pdf)
 
-## Wireless programme and interoperability records
+### RF test tools
+
+[RF test tools in Code Docs](https://docs.ditronix.net/code/rf-test-tools/) explains the vendor firmware and reference examples.
+
+- [ESP32-C3 RF test guide](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32c3/development_stage/rf_test_guide/rf_test_guide.html)
+
+## Wireless programme and interoperability records (includes Bluetooth / BLE)
 
 - [ESP32-C3-MIN-1 & ESP32-C3-WROOM-02 BQB Certification](ESP32-C3-MIN-1%20%26%20ESP32-C3-WROOM-02%20BQB%20Certification.pdf)
 
