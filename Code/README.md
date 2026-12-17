@@ -84,3 +84,24 @@ Electronics engineer, software developer, R&D support, RF engineering, product c
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
+
+<!-- codex-code-tree -->
+## Code tree
+
+```text
+Code/
+├── Home Assistant/
+├── IBEM ESP32C3 SDK 1.00 Firmware/
+├── IBEM ESP32C3 SDK ADC Test/
+├── IBEM ESP32C3 SDK DC Voltage Test/
+├── IBEM ESP32C3 SDK OLED Test/
+├── IBEM ESP32C3 SDK OneWire Temperature Sensor Test/
+├── IBEM ESP32C3 SDK PWM DC Meter Test/
+├── IBEM ESP32C3 SDK RGB LED Test/
+├── IBEM ESP32C3 SDK USER Button Interrupt Test/
+├── IBEM ESP32C3 SDK USER Button Test/
+```
+
+This tree lists the firmware and example areas in this repository.
+<!-- /codex-code-tree -->
+
