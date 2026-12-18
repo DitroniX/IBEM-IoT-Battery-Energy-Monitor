@@ -1,7 +1,7 @@
 <!-- ditronix-code-index -->
 ## Example index
 
-Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+\r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\nRead the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
 ### Metering and calibration
 
@@ -104,4 +104,21 @@ Code/
 
 This tree lists the firmware and example areas in this repository.
 <!-- /codex-code-tree -->
+
+
+## Firmware tree
+
+```text
+Code/
+├── Home Assistant/
+├── IBEM ESP32C3 SDK 1.00 Firmware/
+├── IBEM ESP32C3 SDK ADC Test/
+├── IBEM ESP32C3 SDK DC Voltage Test/
+├── IBEM ESP32C3 SDK OLED Test/
+├── IBEM ESP32C3 SDK OneWire Temperature Sensor Test/
+├── IBEM ESP32C3 SDK PWM DC Meter Test/
+├── IBEM ESP32C3 SDK RGB LED Test/
+├── IBEM ESP32C3 SDK USER Button Interrupt Test/
+├── IBEM ESP32C3 SDK USER Button Test/
+```
 

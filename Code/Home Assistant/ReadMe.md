@@ -1,3 +1,7 @@
+## Getting started
+
+Open an example from this folder, read its local README and source configuration, select the matching board and port, install the required libraries, and upload using the documented serial settings.
+
 # IBEM ESPHome HA YAML
 
 **ESPHome setup** · Choose the YAML for your board and example. The YAML sets the board to `esp32-c3-devkitm-1`. Fill in any required `!secret` values in your local `secrets.yaml`. Validate the YAML in ESPHome Device Builder before installing it.
