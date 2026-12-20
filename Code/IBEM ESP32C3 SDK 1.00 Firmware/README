@@ -1,3 +1,32 @@
+## Project files
+
+<!-- ditronix-project-tree -->
+```text
+IBEM ESP32C3 SDK 1.00 Firmware/
+├── include/
+│   ├── ADC.h
+│   ├── Domoticz.h
+│   ├── EEPROM_AT24.h
+│   ├── I2C.h
+│   ├── LED.h
+│   ├── Meter.h
+│   ├── MQTT.h
+│   ├── NTP.h
+│   ├── OLED.h
+│   ├── OneWireSensor.h
+│   ├── RebootMCU.h
+│   ├── ThingSpeakIoT.h
+│   ├── WiFi-OTA.h
+│   └── WiFi-WebServer.h
+├── src/
+│   ├── Config.h
+│   └── main.cpp
+├── platformio.ini
+├── README
+└── Revisions.md
+```
+<!-- /ditronix-project-tree -->
+
   Dave Williams, DitroniX 2018-2024 (ditronix.net)
   IBEM-1 ESP32-C3 IoT Battery Energy Monitoring v1.0
   Features include MCU Espressif ESP32-C3 Mini | 16bit ADC ADS1115 | 4.5-80V SMPS SSP9459 3V3 | EEPROM AT24C64 | CC6921BSO-100A Current Monitor | DC Bi-Directional Current Sensor | Voltage Sensor | GPIO I2C OLED | USB Flashing Compatible CH340K | PWM Out | NTC | OneWire
@@ -30,3 +59,7 @@
 
   Tags
   Battery, Monitor, IoT, Home Automation, Solar, Energy, MCU, Espressif, ESP32-C3 Mini, 16bit ADC, ADS1115, 4.5-80V SMPS SSP9459 3V3, EEPROM AT24C64, CC6921BSO-100A Current Monitor, DC Bi-Directional Current Sensor, Voltage Sensor, GPIO I2C OLED, USB Flashing Compatible CH340K, PWM Out, NTC, OneWire
+
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Functions)

@@ -122,3 +122,6 @@ Code/
 ├── IBEM ESP32C3 SDK USER Button Test/
 ```
 
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/Board-Devices-and-Functions)
