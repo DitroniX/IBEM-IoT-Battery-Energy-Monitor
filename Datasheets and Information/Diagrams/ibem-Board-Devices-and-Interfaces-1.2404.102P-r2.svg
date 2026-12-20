@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1700" viewBox="0 0 2400 1700" role="img"><title>IBEM Battery Energy Monitor board devices and interfaces</title><desc>Two CC6921 current-sensor paths are shown. ADS1115 reads scaled DC, current, and NTC inputs. Battery supply → SSP9481 → board 3.3 V.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#68778D" stroke-width="2"/></marker></defs><g font-family="Segoe UI,Arial,sans-serif"><rect x="0" y="0" width="2400" height="1700" rx="0" fill="#F4F6FB" stroke="none"/>
+<rect x="55" y="35" width="2290" height="125" rx="20" fill="#241B41" stroke="none"/>
+<text x="90" y="94" font-size="44" font-weight="800" fill="#fff">DitroniX</text>
+<text x="360" y="90" font-size="38" font-weight="700" fill="#fff">IBEM Battery Energy Monitor | Devices and interfaces</text>
+<text x="362" y="130" font-size="23" font-weight="400" fill="#D6D0E5">Functional electrical overview · schematic 1.2404.102P</text>
+<path d="M850 450H760" stroke="#087F80" stroke-width="4" marker-end="url(#arrow)" fill="none"/>
+<path d="M1550 450H1640" stroke="#2864C4" stroke-width="4" marker-end="url(#arrow)" fill="none"/>
+<path d="M1120 840V865H410V890" stroke="#B34568" stroke-width="4" marker-end="url(#arrow)" fill="none"/>
+<path d="M1210 890V840" stroke="#BC7A16" stroke-width="4" marker-end="url(#arrow)" fill="none"/>
+<path d="M1300 840V865H1990V890" stroke="#8651B5" stroke-width="4" marker-end="url(#arrow)" fill="none"/>
+<rect x="60" y="210" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#087F80"/>
+<rect x="61" y="211" width="698" height="62" rx="17" fill="#087F80" stroke="none"/>
+<rect x="61" y="245" width="698" height="28" rx="0" fill="#087F80" stroke="none"/>
+<text x="82" y="252" font-size="27" font-weight="700" fill="#fff">I²C devices</text>
+<rect x="80" y="301" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U3" data-box="80,301,660,59">
+<text x="94" y="325" font-size="23" font-weight="700" fill="#241B41">ADS1115 · U3</text>
+<text x="94" y="352" font-size="19" font-weight="400" fill="#596579">16-bit analogue input conversion</text>
+</g>
+<rect x="80" y="367" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U4" data-box="80,367,660,59">
+<text x="94" y="391" font-size="23" font-weight="700" fill="#241B41">AT24C64 · U4</text>
+<text x="94" y="418" font-size="19" font-weight="400" fill="#596579">Non-volatile parameter storage</text>
+</g>
+<text x="84" y="811" font-size="20" font-weight="500" fill="#596579">17 supporting parts / connectors in coverage detail</text>
+<rect x="850" y="210" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#684B91"/>
+<rect x="851" y="211" width="698" height="62" rx="17" fill="#684B91" stroke="none"/>
+<rect x="851" y="245" width="698" height="28" rx="0" fill="#684B91" stroke="none"/>
+<text x="872" y="252" font-size="27" font-weight="700" fill="#fff">Controller and host</text>
+<rect x="870" y="301" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U1" data-box="870,301,660,59">
+<text x="884" y="325" font-size="23" font-weight="700" fill="#241B41">ESP32-C3-MINI-1-N4 · U1</text>
+<text x="884" y="352" font-size="19" font-weight="400" fill="#596579">Application processor · Wi-Fi / Bluetooth</text>
+</g>
+<rect x="870" y="367" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="X1" data-box="870,367,660,59">
+<text x="884" y="391" font-size="23" font-weight="700" fill="#241B41">32.768kHz · X1</text>
+<text x="884" y="418" font-size="19" font-weight="400" fill="#596579">Clock source · see schematic for fitting</text>
+</g>
+<text x="875" y="451" font-size="24" font-weight="700" fill="#241B41">Board-specific routing</text>
+<text x="875" y="487" font-size="22" font-weight="400" fill="#596579">Two CC6921 current-sensor paths are shown.</text>
+<text x="875" y="525" font-size="22" font-weight="400" fill="#596579">ADS1115 reads scaled DC, current, and NTC inputs.</text>
+<text x="875" y="563" font-size="22" font-weight="400" fill="#596579">Battery supply → SSP9481 → board 3.3 V.</text>
+<text x="875" y="626" font-size="22" font-weight="600" fill="#241B41">Connections are functional groups.</text>
+<text x="875" y="659" font-size="21" font-weight="400" fill="#596579">Use the schematic for pin-level wiring.</text>
+<text x="874" y="811" font-size="20" font-weight="500" fill="#596579">21 supporting parts / connectors in coverage detail</text>
+<rect x="1640" y="210" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#2864C4"/>
+<rect x="1641" y="211" width="698" height="62" rx="17" fill="#2864C4" stroke="none"/>
+<rect x="1641" y="245" width="698" height="28" rx="0" fill="#2864C4" stroke="none"/>
+<text x="1662" y="252" font-size="27" font-weight="700" fill="#fff">SPI, radio, and storage</text>
+<text x="1666" y="327" font-size="24" font-weight="600" fill="#596579">No fitted SPI device</text>
+<rect x="60" y="890" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#B34568"/>
+<rect x="61" y="891" width="698" height="62" rx="17" fill="#B34568" stroke="none"/>
+<rect x="61" y="925" width="698" height="28" rx="0" fill="#B34568" stroke="none"/>
+<text x="82" y="932" font-size="27" font-weight="700" fill="#fff">GPIO, analogue, and local control</text>
+<rect x="80" y="981" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U2, U5" data-box="80,981,660,59">
+<text x="94" y="1005" font-size="23" font-weight="700" fill="#241B41">CC6921BSO-100A · U2, U5</text>
+<text x="94" y="1032" font-size="19" font-weight="400" fill="#596579">Hall-effect current measurement</text>
+</g>
+<rect x="80" y="1047" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="NTC1" data-box="80,1047,660,59">
+<text x="94" y="1071" font-size="23" font-weight="700" fill="#241B41">NTC 10k · NTC1</text>
+<text x="94" y="1098" font-size="19" font-weight="400" fill="#596579">Analogue temperature input</text>
+</g>
+<text x="84" y="1491" font-size="20" font-weight="500" fill="#596579">4 supporting parts / connectors in coverage detail</text>
+<rect x="850" y="890" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#BC7A16"/>
+<rect x="851" y="891" width="698" height="62" rx="17" fill="#BC7A16" stroke="none"/>
+<rect x="851" y="925" width="698" height="28" rx="0" fill="#BC7A16" stroke="none"/>
+<text x="872" y="932" font-size="27" font-weight="700" fill="#fff">Supply and power distribution</text>
+<rect x="870" y="981" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U6" data-box="870,981,660,59">
+<text x="884" y="1005" font-size="23" font-weight="700" fill="#241B41">SSP9481 · U6</text>
+<text x="884" y="1032" font-size="19" font-weight="400" fill="#596579">Main wide-input buck regulator</text>
+</g>
+<rect x="1640" y="890" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#8651B5"/>
+<rect x="1641" y="891" width="698" height="62" rx="17" fill="#8651B5" stroke="none"/>
+<rect x="1641" y="925" width="698" height="28" rx="0" fill="#8651B5" stroke="none"/>
+<text x="1662" y="932" font-size="27" font-weight="700" fill="#fff">Serial interfaces and programming</text>
+<rect x="1660" y="981" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U8" data-box="1660,981,660,59">
+<text x="1674" y="1005" font-size="23" font-weight="700" fill="#241B41">CH340K · U8</text>
+<text x="1674" y="1032" font-size="19" font-weight="400" fill="#596579">USB to UART programming / console</text>
+</g>
+<rect x="1660" y="1047" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U9" data-box="1660,1047,660,59">
+<text x="1674" y="1071" font-size="23" font-weight="700" fill="#241B41">UMH3N · U9</text>
+<text x="1674" y="1098" font-size="19" font-weight="400" fill="#596579">Reset, boot, or signal-level switching</text>
+</g>
+<rect x="1660" y="1113" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U7" data-box="1660,1113,660,59">
+<text x="1674" y="1137" font-size="23" font-weight="700" fill="#241B41">TPD4E1U06DCKR · U7</text>
+<text x="1674" y="1164" font-size="19" font-weight="400" fill="#596579">USB line ESD protection</text>
+</g>
+<text x="1664" y="1491" font-size="20" font-weight="500" fill="#596579">2 supporting parts / connectors in coverage detail</text>
+<rect x="60" y="1550" width="2280" height="95" rx="14" fill="#EBEEF6" stroke="none"/>
+<text x="85" y="1585" font-size="24" font-weight="700" fill="#241B41">Supporting circuitry and interconnect</text>
+<text x="85" y="1620" font-size="22" font-weight="400" fill="#596579">110 physical parts accounted for · 55 additional supply, protection, passive, header, and test-point parts are grouped here.</text>
+<text x="65" y="1678" font-size="21" font-weight="400" fill="#596579">Exact references, sheets, and device-to-block mapping accompany this diagram. Not a substitute for the full schematic.</text></g></svg>
