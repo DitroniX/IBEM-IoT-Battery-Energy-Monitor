@@ -6,12 +6,17 @@ Hardware reference files, component documents and design graphics available in t
 
 [IBEM Battery Energy Monitor documentation](https://ditronix.github.io/projects/ibem/) · [Certification](../Certification/README.md)
 
-## Schematics and system overviews (PDF)
+## Schematic PDF downloads
 
-- [IBEM-ESP32C3-1 IoT Battery Energy Monitor SDK v1.2404.101P - Schematic](IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.101P%20-%20Schematic.pdf)
-- [IBEM-ESP32C3-1 IoT Battery Energy Monitor SDK v1.2404.102P - Schematic](IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf)
-- [IBEM-ESP32C3-1U IoT Battery Energy Monitor SDK v1.2404.102P - Schematic](IBEM-ESP32C3-1U%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf)
-- [IBEM-ESP32C3-SDK v1 2403-100 PROTO Schematic](IBEM-ESP32C3-SDK%20v1%202403-100%20PROTO%20Schematic.pdf)
+Select the schematic that matches your board revision and fitted ESP32-C3 module. The prototype 1.2403-100 schematic has been withdrawn.
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| ESP32-C3-MINI-1 — 1.2404.102P | [Colour](IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not supplied |
+| ESP32-C3-MINI-1U — 1.2404.102P | [Colour](IBEM-ESP32C3-1U%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not supplied |
+| ESP32-C3-MINI-1 — 1.2404.101P | [Colour](IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.101P%20-%20Schematic.pdf) | Not supplied |
 
 ## Datasheets, manuals and reference PDFs
 
@@ -72,7 +77,6 @@ Hardware reference files, component documents and design graphics available in t
 - [IBEM-ESP32C3-SDK v1 2403-100 PROTO PCA Studs Terminals](IBEM-ESP32C3-SDK%20v1%202403-100%20PROTO%20PCA%20Studs%20Terminals.jpg)
 - [IBEM-ESP32C3-SDK v1 2403-100 PROTO PCA](IBEM-ESP32C3-SDK%20v1%202403-100%20PROTO%20PCA.jpg)
 - [IBEM-ESP32C3-SDK v1 2403-100 PROTO Pin Mapping](IBEM-ESP32C3-SDK%20v1%202403-100%20PROTO%20Pin%20Mapping.png)
-- [IBEM-ESP32C3-SDK v1 2403-100 PROTO Schematic](IBEM-ESP32C3-SDK%20v1%202403-100%20PROTO%20Schematic.png)
 - [IBEM-ESP32C3-SDK v1 2403-100 PROTO Studs Test](IBEM-ESP32C3-SDK%20v1%202403-100%20PROTO%20Studs%20Test.jpg)
 - [IBEM-ESP32C3-SDK v1 2403-101P Top](IBEM-ESP32C3-SDK%20v1%202403-101P%20Top.jpg)
 - [IBEM-ESP32C3-SDK v1 2403-101P TopBottom](IBEM-ESP32C3-SDK%20v1%202403-101P%20TopBottom.jpg)
