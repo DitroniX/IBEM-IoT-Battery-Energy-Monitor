@@ -14,8 +14,8 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 
 | Board revision | Colour PDF | BK (black) PDF |
 | --- | --- | --- |
-| ESP32-C3-MINI-1U — 1.2404.102P | [Colour](IBEM-ESP32C3-1U%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not supplied |
-| ESP32-C3-MINI-1 — 1.2404.102P | [Colour](IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not supplied |
+| ESP32-C3-MINI-1U — 1.2404.102P | [Colour](IBEM-ESP32C3-1U%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not Available |
+| ESP32-C3-MINI-1 — 1.2404.102P | [Colour](IBEM-ESP32C3-1%20IoT%20Battery%20Energy%20Monitor%20SDK%20v1.2404.102P%20-%20Schematic.pdf) | Not Available |
 
 ## Datasheets, manuals and reference PDFs
 
