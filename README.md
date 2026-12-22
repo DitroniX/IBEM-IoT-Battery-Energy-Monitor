@@ -120,6 +120,8 @@ Check the DitroniX website for IBEM boards, kit options and compatible accessori
 
 ## Updates
 
+- **1 December 2026 · New IBEM revision in design.** The MCU is being upgraded to ESP32-C6, with new current sensing and an RS-485 interface. Design work is in progress.
+
 -   26-09-20 - Design being finalised.  Production targetted for end of October.
 -   26-06-30 - Test of updated BOM and electrical improvements.
 -   26-05-30 - BOM updates complete.  Design being progressed.
