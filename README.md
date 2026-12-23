@@ -3,7 +3,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/ibem/) · [Code docs](https://docs.ditronix.net/code/IBEM-IoT-Battery-Energy-Monitor/) · [FAQ](https://docs.ditronix.net/projects/ibem/FAQ) · [Board devices](https://docs.ditronix.net/projects/ibem/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/discussions)
+[Project overview](https://docs.ditronix.net/projects/ibem/) · [Code docs](https://docs.ditronix.net/code/IBEM-IoT-Battery-Energy-Monitor/) · [FAQ](https://docs.ditronix.net/projects/ibem/FAQ) · [Board devices](https://docs.ditronix.net/projects/ibem/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/ibem/Updates) · [Discussions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 [IBEM logo (PNG)](Datasheets%20and%20Information/IBEM%20Logo.png)
@@ -11,7 +11,6 @@
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
 
-[**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor?tab=readme-ov-file#updates)
 
 IBEM Connections and Overview
 ![Display-Type-B](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/blob/main/Datasheets%20and%20Information/IBEM%20-%20IoT%20Battery%20Energy%20Monitor%20Board%20SDK%20Connections.jpg?raw=true)
