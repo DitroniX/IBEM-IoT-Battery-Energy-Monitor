@@ -1,16 +1,14 @@
 ## IBEM ESP32C3 IoT Battery Energy Monitor SDK Board
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/ibem/) · [Code docs](https://docs.ditronix.net/code/IBEM-IoT-Battery-Energy-Monitor/) · [FAQ](https://docs.ditronix.net/projects/ibem/FAQ) · [Board devices](https://docs.ditronix.net/projects/ibem/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 [IBEM logo (PNG)](Datasheets%20and%20Information/IBEM%20Logo.png)
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
-
-[![DitroniX WiKi Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki)
-
-[![DitroniX FAQ Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true)](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/wiki/FAQ)
-
-[![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://ditronix.github.io/projects/home-assistant/)
-
-[![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor/discussions)
 
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IBEM-IoT-Battery-Energy-Monitor?tab=readme-ov-file#updates)
